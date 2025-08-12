@@ -1,0 +1,12 @@
+{
+    "MetaModulePluginMaintainer": "oksami",
+    "MetaModulePluginMaintainerEmail": "itsoksami@gmail.com",
+    "MetaModulePluginMaintainerUrl": "https://github.com/Ericxgao/metamodule-drumvoice",
+    "MetaModuleDescription": "DrumVoice for MetaModule",
+    "MetaModuleIncludedModules": [
+        {
+            "slug": "DrumVoice",
+            "name": "DrumVoice"
+        }
+    ]
+}
